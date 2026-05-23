@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title></title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Abscissa, Abscissa;
+    }
+
+    body{
+        background:silver;
+        color:#purple;
+    }
+
+    /* HEADER */
+    header{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:20px 50px;
+        background:white;
+        box-shadow:0 5px 15px rgba(0,0,0,0.05);
+        position:sticky;
+        top:0;
+    }
+
+    header h1{
+        font-size:18px;
+    }
+
+    nav a{
+        margin-left:20px;
+        text-decoration:none;
+        color:#purple;
+        font-size:14px;
+    }
+
+    /* HERO */
+    .hero{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:80px 50px;
+        max-width:1200px;
+        margin:auto;
+    }
+
+    .hero-text{
+        max-width:500px;
+    }
+
+    .hero-text h2{
+        font-size:42px;
+        margin-bottom:15px;
+    }
+
+    .hero-text p{
+        color:#555;
+        margin-bottom:20px;
+    }
+
+    .btn{
+        display:inline-block;
+        padding:12px 22px;
+        background:teal;
+        color:white;
+        border-radius:8px;
+        text-decoration:none;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        background:gold;
+    }
+
+    .hero-box{
+        width:350px;
+        height:250px;
+        background:linear-gradient(135deg,teal,#60a5fa);
+        border-radius:20px;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        color:white;
+        font-size:18px;
+        box-shadow:0 20px 40px rgba(37,99,235,0.3);
+    }
+
+    /* FEATURES */
+    .features{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+        padding:60px 50px;
+        max-width:1200px;
+        margin:auto;
+    }
+
+    .card{
+        background:gold;
+        padding:25px;
+        border-radius:15px;
+        box-shadow:0 10px 20px rgba(0,0,0,0.05);
+        transition:0.3s;
+    }
+
+    .card:hover{
+        transform:translateY(-5px);
+    }
+
+    /* STATS */
+    .stats{
+        display:flex;
+        justify-content:space-around;
+        background:teal;
+        color:white;
+        padding:60px 20px;
+        text-align:center;
+    }
+
+    .stats div h3{
+        font-size:28px;
+    }
+
+    /* PROBLEM */
+    .problem{
+        padding:80px 50px;
+        max-width:900px;
+        margin:auto;
+        text-align:center;
+    }
+
+    .problem h2{
+        font-size:32px;
+        margin-bottom:15px;
+    }
+
+    .problem p{
+        color:black;
+    }
+
+    /* CTA */
+    .cta{
+        background:#111827;
+        color:white;
+        text-align:center;
+        padding:80px 20px;
+    }
+
+    .cta h2{
+        font-size:32px;
+        margin-bottom:15px;
+    }
+
+    footer{
+        text-align:center;
+        padding:20px;
+        font-size:12px;
+        color:blue;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SmartTime</h1>
+    <nav>
+        <a href="#problema">Problema</a>
+        <a href="#modo de uso">Modo de uso</a>
+        <a href="#comprar">Comprar</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Descubre en qué estas perdiendo tu tiempo</h2>
+        <p>
+            Analisa tu día en segundos y entiende como mejorar tu productividad.
+        </p>
+        <a href="#comprar" class="btn">Empezar ahora</a>
+    </div>
+
+    <div class="hero-box">
+         <img src="Prototipo.png">
+    </div>
+</section>
+
+<section class="problem" id="problema">
+    <h2>El problema no es el tiempo...</h2>
+    <p>
+        La mayoría de personas creen que no tienen tiempo suficiente, pero en realidad lo pierde sin darse cuenta en redes sociales, juegos o distracciones constantes
+    </p>
+</section>
+
+<section class="features" id="modo de uso">
+
+    <div class="card">
+        ⚡ Paso 1
+        <p>Registra tus actividades diarias (estudio, redes, juegos, etc).</p>
+    </div>
+
+    <div class="card">
+        🎯 Paso 2
+        <p>El sistema avanzado organizara automaticamente tu tiempo empleado.</p>
+    </div>
+
+    <div class="card">
+        💡 Paso 3
+        <p>Te muestra un resumen claro de como aprovechaste el día.</p>
+    </div>
+
+</section>
+
+<section class="stats">
+    <div>
+        <h3>1M+</h3>
+        Usuarios
+    </div>
+
+    <div>
+        <h3>95%</h3>
+        Nuestros clientes se sienten
+        satisfechos con el servicio
+    </div>
+
+    <div>
+        <h3>En el 1er Día</h3>
+        Resultados
+    </div>
+</section>
+
+<section class="cta" id="comprar">
+    <h2>¿Qué estás esperando?</h2>
+    <p>Accede a al método mas efectivo</p>
+    <br>
+    <a href="#" class="btn">Comprar ahora</a>
+</section>
+
+<footer>
+    Comunicate al: 912345678 para recibir más información
+</footer>
+
+</body>
+</html>
